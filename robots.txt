@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zvuk-z-video.pages.dev/sitemap.xml
