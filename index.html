@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Витягнути аудіо з відео онлайн безкоштовно — конвертер відео в MP3</title>
+  <meta name="description" content="Безкоштовно витягнути звук з відео (MP4, MOV, MKV, AVI) у формат MP3 онлайн прямо в браузері. Без завантаження файлів на сервер, швидко та конфіденційно.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Замініть https://yourdomain.com/ на ваш реальний домен після публікації -->
+  <link rel="canonical" href="https://yourdomain.com/">
+  <link rel="alternate" hreflang="uk-UA" href="https://yourdomain.com/">
+  <link rel="alternate" hreflang="x-default" href="https://yourdomain.com/">
+
+  <!-- Open Graph (Telegram, Viber, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Аудіо з відео онлайн">
+  <meta property="og:title" content="Витягнути аудіо з відео онлайн безкоштовно — MP3 конвертер">
+  <meta property="og:description" content="Миттєве вилучення звуку з відео MP4, MOV, MKV у MP3 прямо у вашому браузері. Повна приватність — файли не передаються на сервер.">
+  <meta property="og:url" content="https://yourdomain.com/">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Витягнути аудіо з відео онлайн безкоштовно — MP3 конвертер">
+  <meta name="twitter:description" content="Швидке вилучення аудіодоріжки з відео в MP3 прямо в браузері без реєстрації та серверів.">
+
+  <!-- Іконка (без зайвого 404 запиту на /favicon.ico) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Cpath d='M26 20v20.5a6.5 6.5 0 1 1-4-6V20l22-5v21.5a6.5 6.5 0 1 1-4-6V20.5L26 24z' fill='%23fff'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Мікророзмітка Schema.org для Google (WebApplication + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Витягнути аудіо з відео в MP3 онлайн",
+        "url": "https://yourdomain.com/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "inLanguage": "uk-UA",
+        "description": "Безкоштовний онлайн-інструмент для вилучення звуку з відеофайлів (MP4, MOV, MKV, AVI) у формат MP3 безпосередньо в браузері на базі FFmpeg WebAssembly.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "UAH"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Чи безпечно завантажувати сюди приватні відео?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Так, на 100%. Відео не передається на жодні сервери — уся обробка відбувається локально у вашому браузері за допомогою технології WebAssembly (FFmpeg)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Які формати відео та аудіо підтримуються?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Підтримуються популярні формати відео MP4, MOV, MKV, AVI, WebM, а також аудіофайли WAV і M4A з конвертацією в MP3 (192 kbps)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чи працює конвертер на телефоні (Android / iPhone)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Так, інструмент працює в сучасних мобільних браузерах (Chrome, Safari, Firefox) без встановлення додатків."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Скільки коштує вилучення звуку з відео?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Конвертація по одному файлу повністю безкоштовна, без реєстрації та без обмежень на кількість конвертацій."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <main class="card">
+    <h1>Витягнути аудіо з відео в MP3</h1>
+    <p class="subtitle">Миттєва конвертація у вашому браузері. Файли не передаються на сторонні сервери.</p>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tabSingle" data-mode="single">Один файл (Швидко)</button>
+      <button class="tab-btn" id="tabBatch" data-mode="batch">Пакетна обробка <span class="badge">PRO / Beta</span></button>
+    </div>
+
+    <!-- Режим 1: Один файл -->
+    <div id="singleMode">
+      <div class="dropzone">
+        <label for="uploader" class="sr-only">Оберіть відео або аудіо файл</label>
+        <input type="file" id="uploader" accept="video/*,audio/*">
+        <p class="hint">Підтримуються MP4, MOV, MKV, AVI, WebM, WAV, M4A (рекомендовано до 1 ГБ)</p>
+      </div>
+      <button id="convertBtn" class="btn-main" disabled>Завантаження рушія FFmpeg...</button>
+      <div id="result"></div>
+    </div>
+
+    <!-- Режим 2: Заглушка для пакетної обробки -->
+    <div id="batchMode" class="hidden">
+      <div class="dropzone">
+        <label for="batchUploader" class="sr-only">Оберіть кілька відео або аудіо файлів</label>
+        <input type="file" id="batchUploader" accept="video/*,audio/*" multiple>
+        <p class="hint">Оберіть від 2 до 50 файлів одночасно для конвертації в ZIP-архів</p>
+      </div>
+      <button id="batchBtn" class="btn-main">Конвертувати всі файли в ZIP</button>
+
+      <div id="stubBox" class="stub-box hidden">
+        <h3>⚙️ Хмарні сервери пакетної обробки на технічному обслуговуванні</h3>
+        <p>Зараз ми оновлюємо виділені сервери для швидкої багатопотокової обробки великих пакетів файлів. Ви можете безкоштовно конвертувати файли по одному у вкладці <strong>«Один файл»</strong> прямо зараз.</p>
+        <p class="stub-note">Залиште email, щоб отримати сповіщення про запуск (бонус: +50 файлів безкоштовно):</p>
+        <form id="waitlistForm" class="waitlist-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="b2f5ff25-5f38-4354-9023-b2544adb7867">
+          <input type="hidden" name="subject" value="Нова заявка в список очікування (Пакетна обробка MP3)">
+          <input type="hidden" name="from_name" value="MP3 Конвертер">
+          <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+          <input type="email" id="waitlistEmail" name="email" placeholder="ваш@email.com" required>
+          <button type="submit" id="waitlistSubmit">Повідомити мене</button>
+        </form>
+        <p id="waitlistSuccess" class="success-msg hidden">✅ Дякуємо! Ми повідомимо вас одразу після запуску серверів.</p>
+        <p id="waitlistError" class="error-msg hidden">❌ Не вдалося надіслати заявку. Спробуйте ще раз пізніше.</p>
+      </div>
+    </div>
+
+    <div class="log-controls">
+      <span id="logToggle">Показати технічний лог FFmpeg</span>
+    </div>
+    <div id="log" class="hidden">Ініціалізація...<br></div>
+  </main>
+
+  <!-- SEO блок для індексації Google -->
+  <section class="seo-section">
+    <h2>Як витягнути звук з відео без втрати якості?</h2>
+    <p>Наш онлайн-конвертер використовує технологію WebAssembly (FFmpeg), що дозволяє відокремити аудіодоріжку від відеоряду безпосередньо на вашому пристрої. Це гарантує повну приватність даних, миттєвий старт без черг на сервері та високу якість MP3 (192 kbps).</p>
+    <ol class="steps-list">
+      <li>Натисніть на поле вибору файлу та оберіть відео з комп’ютера або смартфона (MP4, MOV, MKV, AVI, WebM).</li>
+      <li>Натисніть кнопку <strong>«Витягнути MP3»</strong> — браузер локально обробить звукову доріжку.</li>
+      <li>Завантажте готовий аудіофайл <code>.mp3</code> одним кліком.</li>
+    </ol>
+
+    <h2>Пакетне вилучення аудіо з кількох відео</h2>
+    <p>Для контент-мейкерів, подкастерів, журналістів та монтажерів ми готуємо модуль масової конвертації відео в MP3 одним кліком із завантаженням готового ZIP-архіву.</p>
+
+    <h2>Часті запитання (FAQ)</h2>
+    <details class="faq-item">
+      <summary>Чи безпечно завантажувати сюди приватні відео?</summary>
+      <p>Так, на 100%. Файли не надсилаються на зовнішні сервери — уся обробка виконується локально у вашому браузері.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Які формати відео та аудіо підтримуються?</summary>
+      <p>Підтримуються MP4, MOV, MKV, AVI, WebM, а також аудіофайли WAV і M4A з експортом у стандартний MP3.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Чи працює конвертер на телефоні (Android / iPhone)?</summary>
+      <p>Так, сервіс працює прямо в Chrome, Safari чи Firefox без встановлення додаткових програм.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Скільки коштує вилучення звуку з відео?</summary>
+      <p>Конвертація по одному файлу повністю безкоштовна, без реєстрації та водяних знаків.</p>
+    </details>
+  </section>
+
+  <footer class="site-footer">
+    <p>Працює локально у вашому браузері на базі FFmpeg WebAssembly.</p>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
